@@ -2,18 +2,27 @@
   "name": "digital-eye-photography",
   "version": "1.0.0",
   "private": true,
+  "workspaces": [
+    "digitaleye-photography"
+  ],
   "description": "Digital Eye Photography - A Vite + React project",
   "type": "module",
   "scripts": {
-    "dev": "cd digitaleye-photography && npm run dev",
-    "build": "cd digitaleye-photography && npm run build",
-    "preview": "cd digitaleye-photography && npm run preview",
-    "install-all": "npm install && cd digitaleye-photography && npm install"
+    "dev": "npm --workspace eye run dev",
+    "build": "npm --workspace eye run build",
+    "preview": "npm --workspace eye run preview"
   },
-  "keywords": ["photography", "vite", "react"],
+  "keywords": [
+    "photography",
+    "vite",
+    "react"
+  ],
   "author": "kgowthamcollege",
   "license": "MIT",
   "dependencies": {
     "@supabase/supabase-js": "^2.112.3"
+  },
+  "devDependencies": {
+    "vite": "^8.2.2"
   }
 }
